@@ -70,6 +70,8 @@ python -m unittest discover -s tests -q
 
 The evaluation questions and recorded results are in [`evaluation/faq_test_set.csv`](evaluation/faq_test_set.csv); the methodology and summary are in [`evaluation/test_report.md`](evaluation/test_report.md).
 
+Read the [project overview](PROJECT_OVERVIEW.md) for the problem, approach, lessons, and evaluation summary. See [responsible use](RESPONSIBLE_USE.md) for source-age, privacy, abstention, and human-review guidance.
+
 There is no standalone evaluation-runner script in this project. To repeat the evaluation:
 
 1. Start the app using the instructions above.
