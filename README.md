@@ -4,9 +4,7 @@ A local Flask application that answers campus questions from three indexed PDF d
 
 ## Project Demo
 
-[![Campus FAQ Assistant demo](static/demo-thumbnail.png)](https://youtu.be/6vcgUT_VJ_w)
-
-[Watch the two-minute demo](https://youtu.be/6vcgUT_VJ_w)
+[Watch the two-minute Campus FAQ Assistant demo](https://youtu.be/6vcgUT_VJ_w)
 
 ## Indexed documents
 
