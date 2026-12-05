@@ -2,6 +2,12 @@
 
 A local Flask application that answers campus questions from three indexed PDF documents. It retrieves relevant passages, presents concise answers with PDF page citations, and abstains when the documents do not support an answer. It uses local PDF processing and does not require an LLM service or API key.
 
+## Project Demo
+
+[![Campus FAQ Assistant demo](static/demo-thumbnail.png)](https://youtu.be/6vcgUT_VJ_w)
+
+[Watch the two-minute demo](https://youtu.be/6vcgUT_VJ_w)
+
 ## Indexed documents
 
 The app indexes the PDFs in `documents/`:
